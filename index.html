@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#1b2530">
+  <title>RailHead</title>
+  <!-- Telegram's SDK. Outside Telegram it simply does nothing. -->
+  <script src="https://telegram.org/js/telegram-web-app.js?64"></script>
+  <link rel="stylesheet" href="assets/app-4A46EB85.css">
+</head>
+<body>
+  <div id="app">
+
+    <!-- Title: the survey sheet with its cartouche -->
+    <section id="screen-title" class="screen screen-title">
+      <div id="title-map" class="title-map" aria-hidden="true"></div>
+      <div class="cartouche">
+        <h1 class="wordmark">RailHead</h1>
+        <p class="wordmark-sub">A survey of the routes to the Pacific, and of the men who mean to close them.</p>
+        <div class="menu" id="menu"></div>
+        <p class="menu-note" id="menu-note"></p>
+      </div>
+    </section>
+
+    <!-- The match: ledger bar, survey map, orders panel -->
+    <section id="screen-game" class="screen screen-game" hidden>
+      <header class="ledger" id="ledger"></header>
+      <div class="map-wrap">
+        <div id="map" class="map-host"></div>
+        <div class="map-tools" id="map-tools"></div>
+        <div class="banner" id="banner" hidden></div>
+      </div>
+      <footer class="orders" id="orders"></footer>
+    </section>
+
+    <!-- The shootout -->
+    <section id="screen-duel" class="screen screen-duel" hidden></section>
+
+    <div id="sheets"></div>
+    <div id="toasts" aria-live="polite"></div>
+  </div>
+
+  <script>window.RAILHEAD = {"server":null};</script>
+  <script type="module" src="assets/app-2CST7SFN.js"></script>
+</body>
+</html>
