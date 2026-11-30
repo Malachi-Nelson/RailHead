@@ -1,0 +1,42 @@
+{
+  "name": "railhead",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "RailHead: a turn-based conquest game of the American frontier with first-person shootouts. Telegram Mini App + server.",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node server/index.js --dev",
+    "test": "node --test",
+    "sim": "node tools/sim.mjs",
+    "build:map": "node tools/build-map.mjs",
+    "preview": "node tools/build-preview.mjs",
+    "e2e": "node tools/dev/e2e-online.mjs",
+    "build:pages": "node tools/build-pages.mjs",
+    "check:pages": "node tools/dev/check-pages.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "ws": "^8.23.1"
+  },
+  "devDependencies": {
+    "@fontsource-variable/besley": "^5.3.0",
+    "@fontsource/old-standard-tt": "^5.3.0",
+    "d3-geo": "^3.1.2",
+    "esbuild": "^0.28.2",
+    "polylabel": "^2.1.0",
+    "puppeteer-core": "^25.19.0",
+    "three": "^0.187.0",
+    "topojson-client": "^3.1.0",
+    "topojson-server": "^3.0.1",
+    "topojson-simplify": "^3.0.3",
+    "us-atlas": "^3.0.1"
+  },
+  "homepage": "https://malachi-nelson.github.io/RailHead/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Malachi-Nelson/RailHead.git"
+  }
+}
